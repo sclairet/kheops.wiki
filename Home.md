@@ -8,4 +8,5 @@ backlog:
 - make tunnel demo
 - implement bounce effect
 - make bounce demo (spheres in cube for instance)
+- implement camer motion
 
